@@ -4,8 +4,7 @@ metadata:
   name: todo-service
 spec:
   selector:
-    matchLabels:
-      app: todo
+    app: todo
   ports:
     - protocol: TCP
       port: 80
