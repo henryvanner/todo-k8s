@@ -5,6 +5,7 @@ metadata:
 spec:
   selector:
     app: todo
+  type: LoadBalancer
   ports:
     - protocol: TCP
       port: 80
